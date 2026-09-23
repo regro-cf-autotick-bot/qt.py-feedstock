@@ -1,6 +1,6 @@
 {% set name = "Qt.py" %}
-{% set version = "2.0.3" %}
-{% set sha256 = "4e47c6dfd987fa422fe06c2e25983f8ce45896a11ae7e85f8d6d0fe09fca853f" %}
+{% set version = "2.0.7" %}
+{% set sha256 = "4d053c3bd64b7af5d35ece16c29962c5f0d3dbbf759c94d3fe3d5af68f09623b" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   fn: {{ name }}-{{ version }}.tar.gz
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/qt_py-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/qt_py-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
